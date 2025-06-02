@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drone Fleet Orchestrator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <h1>Drone Fleet Orchestrator</h1>
+      <p>Dispatch autonomous drones across dynamic delivery demand with battery and congestion constraints.</p>
+
+      <label>
+        Fleet Size
+        <input id="fleetSize" type="range" min="4" max="26" value="12" />
+        <span id="fleetSizeValue" class="value"></span>
+      </label>
+
+      <label>
+        Demand Intensity
+        <input id="demand" type="range" min="0.2" max="2.5" step="0.1" value="1.1" />
+        <span id="demandValue" class="value"></span>
+      </label>
+
+      <label>
+        Wind Disturbance
+        <input id="wind" type="range" min="0" max="2" step="0.05" value="0.55" />
+        <span id="windValue" class="value"></span>
+      </label>
+
+      <div class="actions">
+        <button id="pause">Pause</button>
+        <button id="rebalance">Rebalance Routes</button>
+        <button id="reset">Reset Sim</button>
+      </div>
+
+      <article id="metrics" class="card"></article>
+    </section>
+
+    <section class="stage">
+      <canvas id="sky"></canvas>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
